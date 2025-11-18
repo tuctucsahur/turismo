@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Destinos</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f8f8f8;
+  margin: 0;
+}
+
+h1 {
+  color: #333;
+  margin: 20px 0;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.galeria a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+}
+
+.galeria img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria a:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+.galeria span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 0 0 10px 10px;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+<body>
+<header>
+  <h1>Galeria de Destinos</h1>
+   <nav>
+            <a href="index.html">Página Inicial</a>
+        </nav>
+</header>
+  <div class="galeria">
+
+    <a href="destino1.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1481017889/pt/foto/aerial-view-of-the-greenhouse-at-the-botanical-garden-of-curitiba-paran%C3%A1-brazil.jpg?s=612x612&w=0&k=20&c=wUkDslFEYLu7dsErTPnrSCfKSIcHEbu7orNSGd1ET-4=" alt="Praia de Maragogi">
+      <span>Jardim Botânico - Curitiba</span>
+    </a>
+
+    <a href="destino2.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1320979580/pt/foto/beach-brazil-water-blue-pantano-do-sul-florianopolis-praia-summer.jpg?s=612x612&w=0&k=20&c=YFH7PR7hLvG4b4P4uUnh4DAnitHwVS-3alJfmDhGvuA=" alt="Lençóis Maranhenses">
+      <span>Praia do Brasil água azul - Florianópolis</span>
+    </a>
+
+    <a href="destino3.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1345135633/pt/foto/porto-alegre-city.jpg?s=612x612&w=0&k=20&c=kGkDRHj3oXRysbGLe2CwBFCfND0xEzG_cTowKTYLm3c=" alt="Chapada Diamantina">
+      <span>Porto Alegre</span>
+    </a>
+
+    <a href="destino4.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/2184233678/pt/foto/sunset-botany-garden-at-curitiba-in-parana-brazil-southern-region-of-brazil.jpg?s=612x612&w=0&k=20&c=aVCfb4ckdQ4b_eBVpNKZCledKhLDQyIfLR-gSKe-5AI=" alt="Olinda">
+      <span>Jardim Botânico - Curitiba</span>
+    </a>
+
+    <a href="destino5.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/814127490/pt/foto/caracol-falls-in-canela-rio-grande-do-sul-brazil.jpg?s=612x612&w=0&k=20&c=fV0Qbxq4KWFLSRiVT6twp0SCet15IkPcykSOBuoq0Cs=" alt="Jericoacoara">
+      <span>Caracol cai em canela</span>
+    </a>
+    <a href="destino6.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1161260432/pt/v%C3%ADdeo/iguazu-falls-between-brazil-and-argentina-border.avif?s=640x640&k=20&c=eia3f5cGitsAU1nKm5MQ0CYeXFXxJmNywXH3xX3b5f0=" alt="Jericoacoara">
+      <span>Cataratas do Iguaçu</span>
+    </a>
+ <a href="destino7.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1161260432/pt/v%C3%ADdeo/iguazu-falls-between-brazil-and-argentina-border.avif?s=640x640&k=20&c=eia3f5cGitsAU1nKm5MQ0CYeXFXxJmNywXH3xX3b5f0=" alt="Jericoacoara">
+      <span>Cataratas do Iguaçu</span>
+    </a>
+    <a href="destino8.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1445163518/pt/foto/cathedral-of-maring%C3%A1-postcard-of-the-city.jpg?s=612x612&w=0&k=20&c=V6GK3ls_OXuJHEf-sIaAyowOKY-j6QhOEQaridq_p_Q=" alt="Jericoacoara">
+      <span>Catedral de Maringá</span>
+    </a>
+
+        <a href="destino9.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1425048771/pt/foto/gaucho-making-barbecue-at-the-farroupilha-camp.jpg?s=612x612&w=0&k=20&c=Jkgy7iz_u7jTGJxYLboPWK5861Ltnz-IGHikJZkWfAM=" alt="Jericoacoara">
+      <span>Gaúcho faz churrasco no acampamento farroupilha</span>
+    </a>
+
+       <a href="destino10.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1200608958/pt/foto/aerial-view-of-itaipus-dam-foz-do-igua%C3%A7u-paran%C3%A1-brazil-great-landscape-energy-generation.jpg?s=612x612&w=0&k=20&c=TwEZxOsttCKQbDI95Vajyyflg4caTltpeLZXvgMiRIc=" alt="Jericoacoara">
+      <span>Vista aérea da represa de Itaipu, Foz do Iguaçu</span>
+    </a>
+
+       <a href="destino11.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/2151969391/pt/foto/herc%C3%ADlio-luz-bridge.jpg?s=612x612&w=0&k=20&c=nwzb61IH6JimD0LrzoxHI47wvpduQ_M5qLbJcIkXG-A=" alt="Jericoacoara">
+      <span>Hercílio Luz Bridge</span>
+    </a>
+
+       <a href="destino12.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1148541811/pt/foto/ruby-grape-plantation-scientific-name-vitis-vinifera.jpg?s=612x612&w=0&k=20&c=61nmFzbvVhq96HTVr0Nc2skZUkfUiWZndoRIHwENl-Q=" alt="Jericoacoara">
+      <span>Plantação ( parreiral) de Uva Rubi</span>
+    </a>
+
+        <a href="destino13.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1470094558/pt/foto/coastal-region-with-beach-houses-and-greenish-sea.jpg?s=612x612&w=0&k=20&c=9FcxvvWFjH8cFWGPQH2yqN5HfaLeUBXghmSJZSN_gFU=" alt="Jericoacoara">
+      <span>Região costeira com casas de praia e mar esverdeado</span>
+    </a>
+
+       <a href="destino14.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/2210145216/pt/foto/nightlife-energy-in-curitiba-aerial-view.jpg?s=612x612&w=0&k=20&c=gC04DxuydEXwOIekaQ6lKXooVg-HOJeZpj3JA95XyU4=" alt="Jericoacoara">
+      <span>Energia da vida noturna em Curitiba Vista aérea</span>
+    </a>
+
+    <a href="destino15.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1843011180/pt/foto/aerial-view-from-several-smalls-islands-on-panama-river.jpg?s=612x612&w=0&k=20&c=dbwPQq-KC8CArx5Pgzhq2SCITuYd7dctpxVrZGzRd1c=" alt="Jericoacoara">
+      <span>Vista aérea de várias pequenas ilhas no rio Panamá</span>
+    </a>
+
+    
+     <a href="destino16.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/691617638/pt/foto/panoramic-view-of-ships-anchored-in-the-port-of-navegantes-santa-catarina.jpg?s=612x612&w=0&k=20&c=f710rN7ESAbv4fLFs5nMwty_fX8FOeU6Tq_tAmWfHmk=" alt="Jericoacoara">
+      <span>Vista panorâmica de navios ancorados no porto de Navegantes</span>
+    </a>
+
+      <a href="destino17.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/2184189837/pt/foto/view-of-the-serra-ga%C3%BAcha-mountains-gramado-rio-grande-do-sul-brazil.jpg?s=612x612&w=0&k=20&c=7K8gL3dXMmUVnUdQFtI1TmV5nLbMor88t61Fd0ZYkjY=" alt="Jericoacoara">
+      <span>Vista da Serra Gaúcha - Gramado</span>
+    </a>
+
+
+    <a href="destino18.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/2154170329/pt/foto/people-on-salinas-beach-dunas-and-wind-turbines-in-the-background-in-cidreira-brazil.jpg?s=612x612&w=0&k=20&c=QzFBQxEMid_HtrBqKJnl6jqFpZSrRm00EpmTyD2JVkA=" alt="Jericoacoara">
+      <span>Pessoas nas dunas da praia de Salinas e turbinas eólicas ao fundo em Cidreira</span>
+    </a>
+
+    <a href="destino19.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/810922628/pt/foto/entrance-to-gramado-city-gramado-rio-grande-do-sul-brazil.jpg?s=612x612&w=0&k=20&c=6yTNk5ezMQV4Mw9EbrQD8pMD55bYr9CJo1vUypKTBb0=" alt="Jericoacoara">
+      <span>Entrada para a cidade de Gramado (pórtico) - Gramado</span>
+    </a>
+
+    <a href="destino20.html" target="_blank">
+      <img src="https://media.istockphoto.com/id/1399089068/pt/foto/dawn-in-a-region-of-mountains-and-sea.jpg?s=612x612&w=0&k=20&c=rrTADuZ_Zqj5q8vUs5MQUGGpGlnjDSCTi-W8XH0-sXA=" alt="Jericoacoara">
+      <span>Amanhecer em uma região de montanhas e mar</span>
+    </a>    
+  </div>
+
+</body>
+<link rel="stylesheet" href="style.css" />
+</html>

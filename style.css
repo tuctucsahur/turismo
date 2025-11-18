@@ -1,0 +1,123 @@
+:root{
+    --azul:#0b74b6; /*background azul*/
+    --bg:#f6f8fa; /*background geral ou texto*/
+    --texto:#102a43; /*fonte dos cards*/
+}
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--texto);
+}
+header{
+    background: var(--azul);
+    color:#fff;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+header h1{margin: 0; font-size: 1.05rem;}
+nav a{color: #fff; text-decoration: none; margin-left: 12px; font-weight: 600;}
+.banner{
+    text-align:center;
+    padding: 40px 16px;
+    background: linear-gradient(90deg, rgba(11,116,182,0.12), transparent 60%);
+}
+.center{text-align:center; margin: 18px;}
+#campoPesquisa{
+    width:60%;
+    max-width: 520px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+#pesquisa button{ padding: 8px 12px; margin-left: 8px; border-radius: 8px; border: none; background: var(--azul); color:#ffffff; cursor:pointer;}
+.categoria{ padding: 30px 16px; text-align: center;}
+.categoria h2{ color: var(--azul); margin-bottom: 16px;}
+.cards{ display:flex; flex-wrap: wrap; gap: 18px; justify-content: center;}
+.card{
+    width:260px;
+    background: white;
+    border-radius: 10px;
+    box-shadow:0 6px 18px rgba(16, 42, 67, 0.07);
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.18s;
+}
+.card:hover{ transform: translateY(-6px);}
+.card img{ width:100%; height:150px; object-fit: cover; display: block;}
+.card .body{ padding: 12px 14px;}
+.card h3{ margin:4px 0 6px; font-size: 1.05rem;}
+.card p{ margin:0 0 8px; font-size:0.9rem; color:#475569;}
+.controls{ display:flex; justify-content:space-between; align-items:center; gap:8px;}
+.estrelas{ cursor:pointer; user-select:none; font-size:1.05rem;}
+.fav{ cursor:pointer; font-size:1.2rem; color:#94a3b8;}
+.fav.ativo{ color:#ef4444;}
+.btnMini{ padding:6px 8px; background:#eef2ff; border:none; border-radius:6px; color:#4338ca; cursor:pointer; font-weight:600; font-size:0.9rem;}
+.small{ font-size:0.85rem; color:#64748b;}
+#listaRoteiro{ list-style:none; padding:0; max-width:720px; margin:14px auto 0;}
+#listaRoteiro li{ background:white; margin:8px 0; padding:10px 12px; border-radius:8px; box-shadow:0 4px 12px rgba(16,42,67,0.05);}
+footer{ background:var(--azul); color:white; padding:14px 8px; text-align:center; margin-top:30px;}
+@media(max-width:720px){
+    #campoPesquisa{ width:86%;}
+    .card{ width:90%;}
+}
+/* estilos mínimos para cards, botões, estrelas */
+.cards { display:flex; flex-wrap:wrap; gap:12px; }
+.card { border:1px solid #e1e4e8; padding:10px; border-radius:8px; width:260px; box-shadow:0 1px 2px rgba(0,0,0,0.03); }
+.card img{ width:100%; height:140px; object-fit:cover; border-radius:6px; }
+.meta{ display:flex; justify-content:space-between; align-items:center; gap:6px; margin-top:8px; }
+.fav-btn, .ir-btn, .card button{ padding:6px 8px; border-radius:6px; border:1px solid #ccc; background:#fff; cursor:pointer; }
+.fav-btn:hover{ background:#fff0f0; }
+.avalicacao { }
+.star { cursor:pointer; font-size:1.05rem; color:#f5a623; margin-right:2px; user-select:none; }
+.avaliacao span{ margin-right:2px; }
+.small{ font-size:0.9rem; color:#555; }
+.hidden{ display:none !important; }
+
+.centerLink{
+    text-align: center;
+    margin-top: 20px;
+    background-color: #0b74b6;
+}
+
+.maisComida{
+    text-align: center;
+    margin-top: 20px;
+    background-color: #0b74b6;
+}
+
+.maisTurismo{
+    text-align: center;
+    margin-top: 20px;
+    background-color: #0b74b6;
+}
+
+button.busca{
+    padding: 8px 12px; 
+    border-radius: 8px; 
+    border: none; 
+    background: #0b74b6; 
+    color: var(--azul); 
+    font-weight: 650;
+    cursor: pointer;
+
+}
+
+.h1{
+    text-align: center;
+    color: var(--texto);
+    margin-top: 20px;
+}
+  .galeria1{
+    background-color: #0b74b6;
+  display: inline-block;   /* faz o fundo se ajustar ao conteúdo */
+  color: white;            /* texto branco pra contraste */
+  padding: 10px 15px;      /* espaço interno bonito */
+  border-radius: 8px;      /* opcional: cantos arredondados */
+  text-align: center;
+    
+    }

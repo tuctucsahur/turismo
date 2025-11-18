@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Destinos</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f8f8f8;
+  margin: 0;
+}
+
+h1 {
+  color: #333;
+  margin: 20px 0;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.galeria a {
+  position: relative;
+  text-decoration: none;
+  color: white;
+}
+
+.galeria img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria a:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+.galeria span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 0 0 10px 10px;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+<body>
+<header>
+  <h1>Galeria de Destinos</h1>
+   <nav>
+            <a href="index.html">Página Inicial</a>
+        </nav>
+</header>
+  <div class="galeria">
+
+    <a href="destino1.html" target="_blank">
+      <img src="https://media.gettyimages.com/id/dv604015/pt/foto/rio-de-janeiro-brazil.jpg?s=612x612&w=0&k=20&c=UvyWAcLjaTmiemY5FcBH2PBe0Fetulg2ItqTtLYX580=" alt="Praia de Maragogi">
+      <span>Por do sol em Rio de Janeiro</span>
+    </a>
+
+    <a href="destino2.html" target="_blank">
+      <img src="https://www.bing.com/th?id=OADD2.7559603995025_1I4EY1YLAF2EMR08KH&pid=21.2&c=16&roil=0&roit=0.2383&roir=1&roib=0.7617" alt="Lençóis Maranhenses">
+      <span>Ouro Preto</span>
+    </a>
+
+    <a href="destino3.html" target="_blank">
+      <img src="https://visite.museus.gov.br/wp-content/uploads/tainacan-items/14/251042/Reforma-Museu-do-Ipiranga-HF-SP-5-webp._Olho10689.webp" alt="Chapada Diamantina">
+      <span>Museu do Ipiranga</span>
+    </a>
+
+    <a href="destino4.html" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Paraty_05.JPG/1024px-Paraty_05.JPG" alt="Olinda">
+      <span>Paraty - Rj</span>
+    </a>
+
+    <a href="destino5.html" target="_blank">
+      <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/3c/ba/5e/fim-de-tarde-no-lago.jpg?w=700&h=-1&s=1" alt="Jericoacoara">
+      <span>Parque Lago Azul - Curitiba</span>
+    </a>
+    <a href="destino6.html" target="_blank">
+      <img src="https://www.maladeaventuras.com/wp-content/uploads/2022/11/pontos-turisticos-tiradentes.jpg.webp" alt="Jericoacoara">
+      <span>Tiradentes</span>
+    </a>
+ <a href="destino7.html" target="_blank">
+      <img src="https://imgmd.net/images/c_limit%2Cw_1600/v1/guia/1684155/ilha-grande-191-c.jpg" alt="Jericoacoara">
+      <span>Ilha Grande - RJ</span>
+    </a>
+    <a href="destino8.html" target="_blank">
+      <img src="https://blog.123milhas.com/wp-content/uploads/2021/11/banner-3-1.jpg" alt="Jericoacoara">
+      <span>Campos do Jordão - SP</span>
+    </a>
+
+        <a href="destino9.html" target="_blank">
+      <img src="https://blog.123milhas.com/wp-content/uploads/2021/12/BANNER-TEM-QUE-CONHECER-SERRA-DO-CIPO%CC%81-123MILHAS.jpg" alt="Jericoacoara">
+      <span>Serra do cipó - MG</span>
+    </a>
+
+       <a href="destino10.html" target="_blank">
+      <img src="https://th.bing.com/th/id/R.66dc1b5afc07026cdbf8beaf10540d48?rik=HKObBNQzAvmG5w&riu=http%3a%2f%2f4.bp.blogspot.com%2f_sjX51bjYiMA%2fTJjhT7nCoTI%2fAAAAAAAALkA%2fJ95DvV8RA68%2fs1600%2faa.jpg&ehk=pZd1o63QxokUu0AhpLenlygWk296aIw6xfVw8z%2bb1OA%3d&risl=&pid=ImgRaw&r=0" alt="Jericoacoara">
+      <span>Pedra Azul - ES</span>
+    </a>
+
+       <a href="destino11.html" target="_blank">
+      <img src="https://www.melhoresdestinos.com.br/wp-content/uploads/2020/08/inhotim-capa2019-01-1536x805.jpg" alt="Jericoacoara">
+      <span>Inhotim</span>
+    </a>
+
+       <a href="destino12.html" target="_blank">
+      <img src="https://blog.aguiabranca.com.br/wp-content/uploads/2025/03/Cristo_Redentor_-_Rio_de_Janeiro_-_20230321170956-960x580.jpg" alt="Jericoacoara">
+      <span>Cristo Redentor</span>
+    </a>
+
+        <a href="destino13.html" target="_blank">
+      <img src="https://magazine.zarpo.com.br/wp-content/uploads/2018/12/ilhabela_zarpo-1-770x500.jpg" alt="Jericoacoara">
+      <span>Praia Litoral do Norte - SP</span>
+    </a>
+
+       <a href="destino14.html" target="_blank">
+      <img src="https://blog.123milhas.com/wp-content/uploads/2023/01/veja-cinco-formas-diferentes-de-conhecer-o-pao-de-acucar-para-alem-do-bondinho-conexao123.jpg" alt="Jericoacoara">
+      <span>Pão de Açúcar</span>
+    </a>
+
+    <a href="destino15.html" target="_blank">
+      <img src="https://www.melhoresdestinos.com.br/wp-content/uploads/2019/02/passagens-aereas-sao-paulo-capa2019-04.jpg" alt="Jericoacoara">
+      <span>Parque do Ibirapuera</span>
+    </a>
+
+    
+     <a href="destino16.html" target="_blank">
+      <img src="https://riorapido.com.br/wp-content/uploads/2025/05/Maracana-Rio-de-Janeiro-800x480.png" alt="Jericoacoara">
+      <span>Maracanã</span>
+    </a>
+
+      <a href="destino17.html" target="_blank">
+      <img src="https://www.viagensecaminhos.com/wp-content/uploads/2010/09/vila-velha-es.jpg" alt="Jericoacoara">
+      <span>Vila Velha</span>
+    </a>
+
+
+    <a href="destino18.html" target="_blank">
+      <img src="https://blog.aguiabranca.com.br/wp-content/uploads/2024/05/Praca-Dr.-Arthur-Gerhardt-PMDM-2-scaled-1-1024x768.jpg" alt="Jericoacoara">
+      <span>Domingos Martins</span>
+    </a>
+
+    <a href="destino19.html" target="_blank">
+      <img src="https://img.cdndsgni.com/preview/10289883.jpg" alt="Jericoacoara">
+      <span>Avenida Paulista</span>
+    </a>
+
+    <a href="destino20.html" target="_blank">
+      <img src="https://blog.123milhas.com/wp-content/uploads/2021/11/BANNER-PRINCIPAL-1920x1077-20.jpg" alt="Jericoacoara">
+      <span>Guarapari</span>
+    </a>    
+  </div>
+
+</body>
+<link rel="stylesheet" href="style.css" />
+</html>

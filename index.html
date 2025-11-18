@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Guia Turístico do Brasil — descubra lugares, comidas e roteiros incríveis com mapa interativo." />
+  <title>Guia Turístico do Brasil</title>
+
+  <!-- CSS do Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- ajustes rápidos para garantir visibilidade das imagens e links de src -->
+  <style>
+    .card img{ max-width:100%; height:auto; display:block; border-radius:6px; }
+    .img-src-link{ font-size:0.85rem; color:#0366d6; word-break:break-all; display:block; margin-top:6px; text-decoration:none; }
+    .card{ margin-bottom:16px; }
+    .hidden{ display:none !important; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>🇧🇷 Guia Turístico do Brasil</h1>
+    <nav>
+      <a href="#turismo">Turismo</a>
+      <a href="#comidinhas">Pratos</a>
+      <a href="#restaurantes">Restaurantes</a>
+      <a href="#roteiros">Roteiros</a>
+      <a href="#mapa">Mapa</a>
+      <a href="busca.html">Busca ampla</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h2>Clima • Pins automáticos • Distância & tempo estimado</h2>
+    </section>
+
+    <!-- Pesquisa -->
+    <section id="pesquisa" class="center">
+      <input id="campoPesquisa" placeholder="Buscar cidade, pratos ou lugar..." />
+      <button id="btnBuscar">Buscar</button>
+      <button id="btnReset">Mostrar todos</button>
+      <button id="btnMinhaPos">Usar minha localização</button>
+    </section>
+
+    <!-- Turismo -->
+    <section id="turismo" class="categoria">
+      <h2>🗺️ Lugares Turísticos</h2>
+      <div id="cards-turismo" class="cards"></div>
+    </section>
+
+
+<div class="maisTurismo">
+      <nav>
+        <a href="https://guiaviajarmelhor.com.br/100-destinos-para-conhecer-no-brasil/" target="_blank" rel="noopener">mais lugares turísticos</a>
+      </nav>
+</div>
+    <!-- Comidinhas -->
+    <section id="comidinhas" class="categoria">
+      <h2>🍲 Pratos Típicos</h2>
+      <div id="cards-comidinhas" class="cards"></div>
+    </section>
+
+
+    <div class="maisComida">
+      <nav>
+        <a href="https://www.penaestrada.blog.br/comidas-tipicas-do-brasil/" target="_blank" rel="noopener">mais comidinhas típicas</a>
+      </nav>
+    </div>
+
+    <!-- Restaurantes -->
+    <section id="restaurantes" class="categoria">
+      <h2>🍽️ Restaurantes Recomendados</h2>
+      <div id="cards-restaurantes" class="cards"></div>
+    </section>
+<div class="centerLink">
+    <nav>
+      <a href="https://exame.com/casual/os-100-melhores-restaurantes-do-brasil-2025/" target="_blank" rel="noopener">mais restaurantes recomendados</a>
+    </nav>
+    </div>
+
+    <!-- Roteiros -->
+    <section id="roteiros" class="categoria">
+      <h2>🛣️ Roteiros Sugeridos</h2>
+      <p>Favoritos aparecem automaticamente no mapa. Clique em "Gerar meu roteiro" para criar a lista com distâncias e tempos estimados.</p>
+      <button id="btnGerarRoteiro">Gerar meu roteiro</button>
+      <ul id="listaRoteiro"></ul>
+    </section>
+
+    <!-- Mapa -->
+    <section id="mapa" class="categoria">
+      <h2>🗺️ Mapa (Leaflet + OpenStreetMap)</h2>
+      <div id="map" style="height: 480px; width:95%; margin: 0 auto 40px;"></div>
+      <p class="small">Pins = favoritos. Clique no pin para ver info + clima simulado + distância do usuário.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Guia Turístico do Brasil | Feito pra você</p>
+  </footer>
+
+  <!-- JS do Leaflet -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Seu JS -->
+  <script src="script.js"></script>
+</body>
+</html>
